@@ -13,11 +13,18 @@ Public Telco Customer Churn dataset from Kaggle (7,043 customers).
 I used SQL (SQLite) to compare churn by contract and tenure,
 and Python (pandas, matplotlib) to run the queries and chart results.
 
+## Prediction model
+I trained a logistic regression model (scikit-learn) on 80% of
+customers and tested it on the other 20%.
+
+- Recall: 79 % (share of actual cancellations it caught)
+- Precision: 49% (share of flagged customers who cancelled)
+
 ## Limits
 This is a practice dataset showing one snapshot in time.
 It shows who left, not why.
 
 ## How to run
 1. Download the CSV from Kaggle into this folder.
-2. `python -m pip install pandas matplotlib`
+2. `python -m pip install pandas matplotlib scikit-learn`
 3. `python churn.py`
